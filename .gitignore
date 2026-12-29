@@ -1,1 +1,10 @@
 /.env
+
+# Textbooks are copyrighted: add your own PDFs locally
+Textbooks/*
+!Textbooks/.gitkeep
+
+# Built on your computer by main.py
+vector_db*/
+__pycache__/
+.DS_Store

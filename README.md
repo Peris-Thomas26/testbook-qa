@@ -21,7 +21,7 @@ Get a key from [Google AI Studio](https://aistudio.google.com/apikey) and add it
 GEMINI_KEY=your_api_key
 ```
 
-Put PDFs in `Textbooks/`, then index them (type `quit` when the prompt appears):
+Add your own PDFs to `Textbooks/`. No textbooks are included here, because they are copyrighted, and git ignores anything you add. Then index them (type `quit` when the prompt appears):
 
 ```bash
 python main.py
